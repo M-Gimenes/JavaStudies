@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="506.0" prefWidth="658.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javafx.listview.tableview.FXMLListViewTableViewController">
+   <children>
+      <TableView fx:id="tableViewClientes" layoutX="331.0" layoutY="94.0" prefHeight="200.0" prefWidth="210.0">
+        <columns>
+          <TableColumn fx:id="tableColumnClienteNome" prefWidth="102.0" text="Nome" />
+          <TableColumn fx:id="tableColumnClienteTelefone" prefWidth="106.0" text="Telefone" />
+        </columns>
+      </TableView>
+      <Button fx:id="buttonRemoverTableView" layoutX="553.0" layoutY="269.0" mnemonicParsing="false" onAction="#removerItemTableViewClientes" text="Remover Table" />
+      <ListView fx:id="listViewClientes" layoutX="103.0" layoutY="94.0" prefHeight="200.0" prefWidth="200.0" />
+      <Button fx:id="buttonRemoverListView" layoutX="10.0" layoutY="269.0" mnemonicParsing="false" onAction="#removerItemListViewClientes" text="Remover List" />
+   </children>
+</AnchorPane>

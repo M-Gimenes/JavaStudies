@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="384.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javafx.css.FXMLCSSController">
+    <stylesheets>
+        <URL value="@fxmlcss.css" />
+    </stylesheets>
+   <children>
+      <Label layoutX="145.0" layoutY="40.0" text="Label" />
+      <Button layoutX="413.0" layoutY="274.0" mnemonicParsing="false" prefHeight="31.0" prefWidth="30.0" styleClass="inserir" />
+      <Button layoutX="451.0" layoutY="274.0" mnemonicParsing="false" styleClass="alterar" />
+      <Button layoutX="491.0" layoutY="274.0" mnemonicParsing="false" styleClass="remover" />
+      <Label layoutX="34.0" layoutY="38.0" style="-fx-border-color: #3300FF; -fx-border-width: 3;" text="Label" />
+      <Button layoutX="145.0" layoutY="161.0" mnemonicParsing="false" text="Button" />
+      <Button layoutX="34.0" layoutY="155.0" mnemonicParsing="false" style="-fx-font-family: Arial; -fx-font-size: 20;" text="Button" />
+      <TextField layoutX="26.0" layoutY="262.0" style="-fx-background-radius: 10;" />
+      <TextField layoutX="26.0" layoutY="327.0" />
+   </children>
+</AnchorPane>

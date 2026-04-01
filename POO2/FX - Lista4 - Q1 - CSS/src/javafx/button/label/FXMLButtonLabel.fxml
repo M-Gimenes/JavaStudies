@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.chart.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javafx.button.label.FXMLButtonLabelController">
+   <children>
+      <Label fx:id="label" contentDisplay="TOP" graphicTextGap="10.0" layoutX="163.0" layoutY="242.0" nodeOrientation="LEFT_TO_RIGHT" prefHeight="40.0" prefWidth="261.0" text="Quando o botao for clicado este texto mudará!" textOverrun="LEADING_ELLIPSIS" wrapText="true" AnchorPane.bottomAnchor="118.0" AnchorPane.leftAnchor="163.0" AnchorPane.rightAnchor="176.0" AnchorPane.topAnchor="242.0">
+      </Label>
+      <Button fx:id="button" layoutX="269.0" layoutY="161.0" lineSpacing="2.0" mnemonicParsing="false" onAction="#clicarBotaoMostrarLabel" text="Botão" />
+   </children>
+</AnchorPane>

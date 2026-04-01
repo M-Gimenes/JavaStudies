@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="245.0" prefWidth="365.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javafx.listview.FXMLListViewController">
+   <children>
+      <ListView fx:id="listViewClientes" layoutX="14.0" layoutY="34.0" onMouseClicked="#clicarMouseItemListViewClientes" prefHeight="200.0" prefWidth="200.0" />
+      <Button fx:id="buttonRemoveItem1" layoutX="266.0" layoutY="34.0" mnemonicParsing="false" onAction="#removerItemListViewClientes" text="Remover Item" />
+   </children>
+</AnchorPane>

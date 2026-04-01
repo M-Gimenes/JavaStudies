@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="189.0" prefWidth="402.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javafx.combobox.FXMLComboBoxController">
+   <children>
+      <ComboBox fx:id="comboBoxClientes" layoutX="53.0" layoutY="70.0" onAction="#selecionarItemComboBoxClientes" prefHeight="25.0" prefWidth="168.0" promptText="Selecione um Cliente..." />
+      <Button fx:id="buttonRemover" layoutX="269.0" layoutY="70.0" mnemonicParsing="false" onAction="#removerItemComboBoxClientes" text="Remover" />
+   </children>
+</AnchorPane>

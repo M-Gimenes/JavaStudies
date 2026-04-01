@@ -1,0 +1,11 @@
+.button {
+    -fx-border-color: #e2e2e2;
+    -fx-background-radius: 0;
+    -fx-background-color: #1d1d1d;
+    -fx-border-color: #000;
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-font-size: 11pt;
+    -fx-text-fill: #d8d8d8;
+    -fx-background-image: url("botao.jpg");
+}
+

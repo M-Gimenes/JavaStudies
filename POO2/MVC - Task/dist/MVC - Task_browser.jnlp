@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="MVC - Task_browser.jnlp">
+  <information>
+    <title>MVC - Task</title>
+    <vendor>Rafael</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="MVC_-_Task.jar" size="41728" download="eager" />
+    <jar href="lib\postgresql-42.2.5.jar" size="825943" download="eager" />
+    <jar href="lib\postgresql-9.4.1209.jar" size="678049" download="eager" />
+  </resources>
+  <applet-desc  width="800" height="600" main-class="mvc.Main"  name="MVC - Task" >
+  </applet-desc>
+  <update check="always"/>
+</jnlp>

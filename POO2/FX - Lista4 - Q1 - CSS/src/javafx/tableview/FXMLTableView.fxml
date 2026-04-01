@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="239.0" prefWidth="333.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="javafx.tableview.FXMLTableViewController">
+   <children>
+      <TableView fx:id="tableViewClientes" layoutX="32.0" layoutY="25.0" prefHeight="200.0" prefWidth="210.0">
+        <columns>
+          <TableColumn fx:id="tableColumnClienteNome" prefWidth="102.0" text="Nome" />
+          <TableColumn fx:id="tableColumnClienteTelefone" prefWidth="106.0" text="Telefone" />
+        </columns>
+         <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+         </columnResizePolicy>
+      </TableView>
+      <Button fx:id="buttonRemover" layoutX="258.0" layoutY="195.0" mnemonicParsing="false" onAction="#removerItemTableViewClientes" text="Remover" />
+   </children>
+</AnchorPane>
